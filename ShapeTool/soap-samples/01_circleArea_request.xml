@@ -1,0 +1,9 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:tns="http://shapetool.woldia.edu.et/">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <tns:circleArea>
+            <tns:radius>5.0</tns:radius>
+        </tns:circleArea>
+    </soapenv:Body>
+</soapenv:Envelope>

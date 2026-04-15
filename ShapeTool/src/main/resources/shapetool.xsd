@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:tns="http://shapetool.woldia.edu.et/"
+           targetNamespace="http://shapetool.woldia.edu.et/"
+           elementFormDefault="qualified">
+
+    <!-- ===== Reusable Restricted Type ===== -->
+    <!-- Positive double: prevents zero and negative input values -->
+    <xs:simpleType name="positiveDouble">
+        <xs:restriction base="xs:double">
+            <xs:minExclusive value="0"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- ===== circleArea ===== -->
+    <xs:element name="circleAreaRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="radius" type="tns:positiveDouble"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="circleAreaResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="area" type="xs:double"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- ===== squareArea ===== -->
+    <xs:element name="squareAreaRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="side" type="tns:positiveDouble"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="squareAreaResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="area" type="xs:double"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- ===== rectangleArea ===== -->
+    <xs:element name="rectangleAreaRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="length" type="tns:positiveDouble"/>
+                <xs:element name="width"  type="tns:positiveDouble"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="rectangleAreaResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="area" type="xs:double"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- ===== parallelogramArea ===== -->
+    <xs:element name="parallelogramAreaRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="base"   type="tns:positiveDouble"/>
+                <xs:element name="height" type="tns:positiveDouble"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="parallelogramAreaResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="area" type="xs:double"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- ===== triangleArea ===== -->
+    <xs:element name="triangleAreaRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="base"   type="tns:positiveDouble"/>
+                <xs:element name="height" type="tns:positiveDouble"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="triangleAreaResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="area" type="xs:double"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

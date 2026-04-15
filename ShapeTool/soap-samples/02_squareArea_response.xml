@@ -1,0 +1,10 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:tns="http://shapetool.woldia.edu.et/">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <tns:squareAreaResponse>
+            <!-- area = 9² = 81.0 -->
+            <tns:area>81.0</tns:area>
+        </tns:squareAreaResponse>
+    </soapenv:Body>
+</soapenv:Envelope>

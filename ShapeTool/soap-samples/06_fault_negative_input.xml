@@ -1,0 +1,24 @@
+<!-- Example: sending a negative radius triggers a SOAP Fault -->
+
+<!-- REQUEST -->
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:tns="http://shapetool.woldia.edu.et/">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <tns:circleAreaRequest>
+            <tns:radius>-5.0</tns:radius>
+        </tns:circleAreaRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+<!-- RESPONSE (SOAP Fault) -->
+<!--
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+    <soapenv:Body>
+        <soapenv:Fault>
+            <faultcode>tns:INVALID_INPUT</faultcode>
+            <faultstring>Parameter 'radius' must be a positive number. Received: -5.0</faultstring>
+        </soapenv:Fault>
+    </soapenv:Body>
+</soapenv:Envelope>
+-->
